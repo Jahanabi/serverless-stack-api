@@ -1,6 +1,11 @@
 {
   "body": "{\"content\":\"new world\",\"attachment\":\"new.jpg\"}",
   "pathParameters": {
-    "id": "ac68a200-fd52-11f1-8ea8-a32ae6561687"
+    "id": "55350830-fe00-11f1-aeba-0b6ec66f836d"
+  },
+  "requestContext": {
+    "identity": {
+      "cognitoIdentityId": "USER-SUB-1234"
+    }
   }
 }
